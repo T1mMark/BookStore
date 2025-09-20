@@ -1,7 +1,6 @@
 package uz.booker.bookstore.util;
 
 
-
 import lombok.Getter;
 import lombok.RequiredArgsConstructor;
 
@@ -25,18 +24,18 @@ public class ApiListUtil {
             "v3/api-docs.yaml",
     };
 
-     public static final String[]  WHITE_LIST_URL = {
+    public static final String[] WHITE_LIST_URL = {
             "/api/v1/auth/**",
             "/api/v1/test",
             "/api/v1/register",
             "/api/v1/login/**",
             "/user/**",
             "/permission/**",
-             "/orders/**",
-             "/cart/**",
+            "/orders/**",
+            "/cart/**",
     };
 
-     public static final String[] AUTH_LIST_URL = {
+    public static final String[] AUTH_LIST_URL = {
             "/api/v1/register",
             "/api/v1/login/**",
             "/api/v1/verify-account",

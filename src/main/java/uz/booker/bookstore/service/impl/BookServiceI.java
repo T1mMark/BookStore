@@ -88,7 +88,7 @@ public class BookServiceI implements BookService {
         BookImage currentCover = bookImageRepo.findByBookIdAndIsCoverTrue(bookId);
         if (currentCover != null) {
             currentCover.setOriginalName(file.getOriginalFilename());
-            currentCover.setPathWithOriginalName(filePath);
+            currentCover.   setPathWithOriginalName(filePath);
             currentCover.setGenerateName(fileName);
             bookImageRepo.save(currentCover);
         } else {

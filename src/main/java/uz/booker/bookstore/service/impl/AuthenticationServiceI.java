@@ -88,7 +88,7 @@ public class AuthenticationServiceI implements AuthenticationService {
     public JwtAuthorizationResponse registerAdmin(SignUpRequest request){
         var admin = User.builder()
                 .fullName(request.getFullName())
-                .email(request.getEmail())
+                .email(request  .getEmail())
                 .password(passwordEncoder.encode(request.getPassword()))
                 .role(ADMIN)
                 .build();

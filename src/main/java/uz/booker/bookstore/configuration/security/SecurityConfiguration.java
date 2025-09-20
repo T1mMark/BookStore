@@ -62,9 +62,7 @@ public class SecurityConfiguration {
                         .logoutSuccessUrl("/api/v1/login")
                         .addLogoutHandler(logoutHandler)
                         .logoutSuccessHandler((request, response, authentication)
-                                -> SecurityContextHolder.clearContext()))
-
-        ;
+                                -> SecurityContextHolder.clearContext()));
 
         return http.build();
     }

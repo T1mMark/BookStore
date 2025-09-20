@@ -19,7 +19,7 @@ public class JwtServiceI implements JwtService {
     @Value("${application.security.jwt.secret-key}")
     private String secretKey;
 
-    @Value(("${application.security.jwt.expiration}"))
+    @Value("${application.security.jwt.expiration}")
     private Long jwtExpiration;
 
     private static Set<String> invalidatedTokens = new HashSet<>();
